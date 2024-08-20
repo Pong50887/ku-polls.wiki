@@ -1,7 +1,7 @@
 # KU Polls Vision and Scope
 
 Author:  Pichayoot Tanasinanan    
-Revised: 17-8-2024
+Revised: 20-8-2024
 
 ## Background
 
