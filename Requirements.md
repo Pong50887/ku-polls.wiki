@@ -10,6 +10,9 @@
 - **Vote on Polls:**
   - Users should be able to vote on polls they are eligible for.
   - Users can only vote once per poll.
+- **View Poll Results:**
+  - Users should be able to view poll results in real-time.
+  - Poll results should be displayed in both numerical and graphical formats.
 
 ## 2. Non-Functional Requirements
 - **Performance:**
