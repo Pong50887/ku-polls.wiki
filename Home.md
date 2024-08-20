@@ -1,4 +1,6 @@
 # Project Documentation
 
 [My ISO Course Material](https://cpske.github.io/ISP/)
-
+[Project Plan])(https://github.com/Pong50887/ku-polls/wiki/Project-Plan)
+[Project Requirements](https://github.com/Pong50887/ku-polls/wiki/Requirements)
+[Project Vision and Scope](https://github.com/Pong50887/ku-polls/wiki/Vision-and-Scope)
