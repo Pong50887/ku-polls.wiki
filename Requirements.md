@@ -1,13 +1,15 @@
 # Project Requirements
 
 ## 1. Functional Requirements
-- **User Authentication:**
-  - Users must be able to create an account using an email address and password.
-  - Users must be able to log in using their credentials.
-- **User Dashboard:**
-  - Users should have access to a personalized dashboard showing their activity and statistics.
-- **Data Export:**
-  - Users should be able to export their data in CSV format.
+- **User Registration and Authentication:**
+  - Users must be able to sign up using an email and password.
+  - Users must be able to log in and out securely.
+- **Create Polls:**
+  - Users should be able to create new polls with multiple options.
+  - Polls should support different types (e.g., single-choice, multiple-choice).
+- **Vote on Polls:**
+  - Users should be able to vote on polls they are eligible for.
+  -Users can only vote once per poll.
 
 ## 2. Non-Functional Requirements
 - **Performance:**
