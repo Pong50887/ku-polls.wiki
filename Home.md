@@ -2,7 +2,7 @@
 
 [My ISO Course Material](https://cpske.github.io/ISP/)
 
-[Project Plan])(https://github.com/Pong50887/ku-polls/wiki/Project-Plan)
+[Project Plan](https://github.com/Pong50887/ku-polls/wiki/Project-Plan)
 
 [Project Requirements](https://github.com/Pong50887/ku-polls/wiki/Requirements)
 
