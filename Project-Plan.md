@@ -52,7 +52,7 @@ Each iteration starts on Monday and ends on Sunday.
 - The application is written in Python using the Django framework.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
-- Pycharm IDE for coding and running tests.
+- PyCharm IDE for coding and running tests.
 
 
 
