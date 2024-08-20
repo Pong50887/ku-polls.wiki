@@ -79,7 +79,7 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Create and test installation instructions. |
 |           | Review, document, and cleanup all code. |
 
-### Milestones
+## Milestones
 
 | Iteration | Milestone |
 |:---------:|-----------|
