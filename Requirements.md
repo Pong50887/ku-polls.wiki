@@ -13,6 +13,4 @@
 - **View Poll Results:**
   - Users should be able to view poll results in real-time.
   - Poll results should be displayed in both numerical and graphical formats.
-- **View Poll Results:**
-  - Users should be able to view poll results in real-time.
-  - Poll results should be displayed in both numerical and graphical formats.
+
