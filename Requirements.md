@@ -13,4 +13,6 @@
 - **View Poll Results:**
   - Users should be able to view poll results in real-time.
   - Poll results should be displayed in both numerical and graphical formats.
-
+- **Poll Management:**
+  - Users can edit or delete polls they have created.
+  - Users can close polls to stop further voting.
