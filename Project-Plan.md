@@ -20,7 +20,7 @@ Project documents and technical documents are stored in the project wiki on Gith
 Project documents include:
 - [[Project Plan]](https://github.com/Pong50887/ku-polls/wiki/Project-Plan)
 - [[Requirements]](https://github.com/Pong50887/ku-polls/wiki/Requirements)
-- [[Vision and Scope]](https://github.com/Pong50887/ku-polls/wiki/Vision) statement
+- [[Vision and Scope]](https://github.com/Pong50887/ku-polls/wiki/Vision-And-Scope) statement
 - Iteration Plan for each iteration
 - Summary of Retrospectives
 - Software design documents
