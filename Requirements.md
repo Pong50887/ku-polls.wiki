@@ -1,6 +1,6 @@
 # Project Requirements
 
-## Functional Requirements
+## 1. Functional Requirements
 1. User Registration and Authentication:**
 2. Users must be able to sign up using an email and password.
 3. Users must be able to log in and out securely.
