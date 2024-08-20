@@ -9,7 +9,7 @@
   - Polls should support different types (e.g., single-choice, multiple-choice).
 - **Vote on Polls:**
   - Users should be able to vote on polls they are eligible for.
-  -Users can only vote once per poll.
+  - Users can only vote once per poll.
 
 ## 2. Non-Functional Requirements
 - **Performance:**
