@@ -50,7 +50,6 @@ Each iteration starts on Monday and ends on Sunday.
 ## Technology and Tools
 
 - The application is written in Python using the Django framework.
-- Bitbucket for source code management, issue tracking, and automated testing.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 - Eclipse IDE for coding and running tests.
