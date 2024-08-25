@@ -7,6 +7,7 @@ The web app that displays poll questions and allows users to vote. Voting result
 1. The web app display list of available poll questions and allows users to vote on them.
 2. The web app displays the number of votes for each poll question.
 4. Voting results will not be lost even if the web app is restarted.
+
 ## Features
 
 1. Displays the list of available poll questions.
