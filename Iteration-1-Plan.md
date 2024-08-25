@@ -4,12 +4,12 @@ The web app that displays poll questions and allows users to vote. Voting result
 
 ## Features
 
-Displays the list of available poll questions.
-Each poll question can be linked to a list of choices page.
-Users can vote on the selected poll question during the time the poll question is open.
-After voting, users can view the number of votes for each choice in the poll question.
-The poll questions and responses are saved to the database.
-Administrators can add or edit poll questions and choices.
+1. Displays the list of available poll questions.
+2. Each poll question can be linked to a list of choices page.
+3. Users can vote on the selected poll question during the time the poll question is open.
+4. After voting, users can view the number of votes for each choice in the poll question.
+5. The poll questions and responses are saved to the database.
+6. Administrators can add or edit poll questions and choices.
 
 ## Milestone
 
