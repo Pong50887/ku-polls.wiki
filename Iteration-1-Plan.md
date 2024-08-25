@@ -2,16 +2,17 @@
 
 The web app that displays poll questions and allows users to vote. Voting results will not be lost even if the web app is restarted. Users can view the number of votes for each poll question they have selected.
 
-Features
+## Features
+
 Displays the list of available poll questions.
 Each poll question can be linked to a list of choices page.
 Users can vote on the selected poll question during the time the poll question is open.
 After voting, users can view the number of votes for each choice in the poll question.
 The poll questions and responses are saved to the database.
 Administrators can add or edit poll questions and choices.
-Milestone
+
+## Milestone
+
 The web app display list of available poll questions and allows users to vote on them.
 The web app displays the number of votes for each poll question.
 Voting results will not be lost even if the web app is restarted.
-Tasks
-All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Pichayanon/projects/1).
