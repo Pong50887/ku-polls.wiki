@@ -4,4 +4,4 @@
 
 ## Iteration 3
 
-![UML Domain Class Diagram](https://github.com/user-attachments/assets/5a0745b5-5d9e-4a8b-99c0-8bd6f0857088)
+![Iteration 3](https://github.com/user-attachments/assets/afa0e386-b27d-4c3e-bedb-dd5e7b65cc85)
