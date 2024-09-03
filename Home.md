@@ -11,3 +11,5 @@
 [Iteration 1](https://github.com/Pong50887/ku-polls/wiki/Iteration-1-Plan)
 
 [Iteration 2](https://github.com/Pong50887/ku-polls/wiki/Iteration-2-Plan)
+
+[Domain Model](https://github.com/Pong50887/ku-polls/wiki/Domain-Model)
