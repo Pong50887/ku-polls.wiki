@@ -9,10 +9,9 @@ In this iteration, the goals include add authentication, requiring visitors to l
 
 ## Features
 
-1. Displays the list of available poll questions.
-2. Each poll question can be linked to a list of choices page.
-3. Users can vote on the selected poll question during the time the poll question is open.
-4. After voting, users can view the number of votes for each choice in the poll question.
-5. The poll questions and responses are saved to the database.
-6. Administrators can add or edit poll questions and choices.
+1. A visitor must authenticate in order to submit a vote or change previously selected vote.
+2. If a user selects a poll they have already voted, the list of choices show which choice they previously selected.
+3. When a user submits a vote there is confirmation message.
+4. A user gets only 1 vote per poll question.
+5. Add a link to login or logout to the polls index page.
 
