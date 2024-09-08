@@ -17,3 +17,5 @@ The web app that displays poll questions and allows users to vote. Voting result
 5. The poll questions and responses are saved to the database.
 6. Administrators can add or edit poll questions and choices.
 
+## Task
+[Iteration 1 task](https://github.com/users/Pong50887/projects/1/views/1)
