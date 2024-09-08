@@ -18,3 +18,5 @@ In this iteration, the goals include add an end date feature for polls, improve 
 7. Sensitive configuration data is separated from code.
 8. Automatic running of unit tests.
 
+## Task
+[Iteration 2 task](https://github.com/users/Pong50887/projects/1/views/12)
