@@ -15,3 +15,5 @@ In this iteration, the goals include add authentication, requiring visitors to l
 4. A user gets only 1 vote per poll question.
 5. Add a link to login or logout to the polls index page.
 
+## Task
+(Iteration 3 task)[https://github.com/users/Pong50887/projects/1/views/13]
