@@ -1,12 +1,11 @@
 ## Goal
 
-The web app that displays poll questions and allows users to vote. Voting results will not be lost even if the web app is restarted. Users can view the number of votes for each poll question they have selected.
+In this iteration, the goals include add authentication, requiring visitors to log in before voting, allow users to view their old votes and change them , and add link for login or logout in all web page.
 
 ## Milestone
 
-1. The web app display list of available poll questions and allows users to vote on them.
-2. The web app displays the number of votes for each poll question.
-4. Voting results will not be lost even if the web app is restarted.
+1. A visitor can login and logout.
+2. A visitor must authenticate before submit vote or change previously selected vote.
 
 ## Features
 
