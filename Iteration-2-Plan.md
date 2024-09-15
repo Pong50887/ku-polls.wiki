@@ -18,11 +18,11 @@ In this iteration, the goals include add an end date feature for polls, improve 
 7. Sensitive configuration data is separated from code.
 8. Automatic running of unit tests.
 
-## Task
-[Iteration 2 task](https://github.com/users/Pong50887/projects/1/views/12)
-
 ## Acceptance Criteria
 1. Voting is only allowed during the poll's active period, from start to end date.
 2. Navigation is smooth and UI enhancements are implemented.
 3. Configuration settings are properly externalized.
 4. All tests successfully pass.
+
+## Task
+[Iteration 2 task](https://github.com/users/Pong50887/projects/1/views/12)
