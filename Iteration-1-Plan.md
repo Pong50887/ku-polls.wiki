@@ -18,9 +18,9 @@ The web app that displays poll questions and allows users to vote. Voting result
 6. Administrators can add or edit poll questions and choices.
 
 ## Acceptance Criteria
-Polls should be visible only after the specified start date.
-Users should be able to vote and have their votes counted.
-Admin changes to polls should be immediately reflected in the application.
+1. Polls should be visible only after the specified start date.
+2. Users should be able to vote and have their votes counted.
+3. Admin changes to polls should be immediately reflected in the application.
 
 ## Task
 [Iteration 1 task](https://github.com/users/Pong50887/projects/1/views/1)
