@@ -15,5 +15,12 @@ In this iteration, the goals include add authentication, requiring visitors to l
 4. A user gets only 1 vote per poll question.
 5. Add a link to login or logout to the polls index page.
 
+## Acceptance Criteria
+1. Only authenticated users can vote or modify their votes.
+2. Users can view and change their previous vote within the voting period.
+4. A visual confirmation is shown after vote submission.
+5. Login and logout links are consistently visible across all pages.
+6. Logging captures key user actions (e.g., login, logout, vote submission), including user IP addresses for login/logout and user details for vote submissions.
+
 ## Task
 [Iteration 3 task](https://github.com/users/Pong50887/projects/1/views/13)
