@@ -19,3 +19,8 @@ The web app that displays poll questions and allows users to vote. Voting result
 
 ## Task
 [Iteration 1 task](https://github.com/users/Pong50887/projects/1/views/1)
+
+## Acceptance Criteria
+Polls should be visible only after the specified start date.
+Users should be able to vote and have their votes counted.
+Admin changes to polls should be immediately reflected in the application.
